@@ -13,3 +13,12 @@
 0.0.0.0 thumbs4.imagebam.com
 0.0.0.0 i.ibb.co
 0.0.0.0 files.catbox.moe
+# ------ Amazon OTA updates ------
+0.0.0.0 d1s31zyz7dcc2d.cloudfront.net
+0.0.0.0 prod.ota-cloudfront.net
+0.0.0.0 softwareupdates.amazon.com
+0.0.0.0 d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net
+0.0.0.0 d2jmp5j6kma5v6.cloudfront.net
+0.0.0.0 dd6dycghj50pd.cloudfront.net
+0.0.0.0 updates.amazon.com
+# ---------------------------------
