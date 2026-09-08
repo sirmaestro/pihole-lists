@@ -22,3 +22,19 @@
 0.0.0.0 dd6dycghj50pd.cloudfront.net
 0.0.0.0 updates.amazon.com
 # ---------------------------------
+# ------ LG Spyware ------
+0.0.0.0 snu.lge.com
+0.0.0.0 su.lge.com
+0.0.0.0 su-ssl.lge.com
+0.0.0.0 nsu.lge.com
+0.0.0.0 snu-dev.lge.com
+0.0.0.0 su-dev.lge.com
+0.0.0.0 156.147.69.32
+0.0.0.0 nextlgsdp.com
+0.0.0.0 ibs.nextlgsdp.com
+0.0.0.0 ibsstat.nextlgsdp.com
+0.0.0.0 rdx2.nextlgsdp.com
+0.0.0.0 lgshopsvc.lgappstv.com
+0.0.0.0 lggalleryplus.com
+0.0.0.0 tv.wiselg.com
+# ---------------------------------
