@@ -1,5 +1,5 @@
 # pihole-lists
-Personal lists
+Personal lists for use with https://github.com/jacklul/pihole-updatelists
 
 # Usage
 | File Name | Description | Raw Link |
